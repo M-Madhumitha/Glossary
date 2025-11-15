@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@300;500;700&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Raleway', sans-serif;
+}
+
+body {
+  background-color: #020024; 
+  background-image: linear-gradient(135deg,rgba(2, 0, 36, 1) 0%,rgba(9, 9, 121, 1) 50%,rgb(0, 0, 0) 100%);
+  padding: 40px 20px;
+  color: #fff;
+  min-height: 100vh;
+}
+
+.word {
+  text-align: center;
+  color: white;
+  font-size: 30px;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+.para{
+  width: 900px;
+  font-size: 20px;
+  margin-bottom: 40px;
+  margin-left: 300px;
+  text-align: center;
+  line-height: 35px;
+  letter-spacing: 1.5px;
+}
+
+
+.dic {
+  text-align: center;
+  font-size: 64px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #ffffff;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.formtag {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.inputtype {
+  width: 500px;
+  height: 48px;
+  border-radius: 24px;
+  border: 2px solid #ffffff;
+  background: transparent;
+  padding: 0 20px;
+  font-size: 18px;
+  color: white;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.inputtype:focus {
+  border-color: #00d4ff;
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+::placeholder {
+  font-size: 14px;
+  color: #cccccc;
+}
+
+button {
+  padding: 12px 24px;
+  border-radius: 24px;
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+button:hover {
+  background: rgba(0, 212, 255, 0.3);
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.7);
+}
+
+button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  height: 100%;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.3);
+  transition: left 0.4s;
+  z-index: 0;
+}
+
+button:hover::before {
+  left: 100%;
+}
+
+.card {
+  max-width: 700px;
+  background-color: rgba(255, 255, 255, 0.05);
+  margin: 0 auto;
+  padding: 32px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.1);
+  animation: fadeIn 0.5s ease forwards;
+  opacity: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.cardsec {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 16px 20px;
+  border-radius: 12px;
+  border-left: 4px solid #00d4ff;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.parts{
+  color: rgba(0, 212, 255, 1) ;
+  font-weight: 700;
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.definition {
+  color: #ffffff;
+  font-size: 16px;
+  padding-left: 10px;
+  position: relative;
+}
+
+.definition::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #00d4ff;
+}
+
+
+.card p {
+  margin-bottom: 10px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+}
